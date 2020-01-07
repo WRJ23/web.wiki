@@ -30,14 +30,12 @@
 
      'use strict'
      const merge = require('webpack-merge')
-     const prodEnv = require('./prod.env')
      const prodEnv = require('./uat.env')
 
      module.exports = merge(prodEnv, {
        NODE_ENV: '"development"',
        ENV_CONFIG: '"dev"',
        API_ADDRESS: "''"
-       // ADDRESS: "'http://localhost:8089'",
      })
 
 ### 6.build/build.js
@@ -56,8 +54,7 @@
        output: {
          path: config.build.assetsRoot,
          filename: '[name].js',
-         publicPath: process.env.NODE_ENV === 'production'
-         publicPath: process.env.ENV_CONFIG === 'prod'  //此行
+         publicPath: process.env.ENV_CONFIG === 'prod'  //修改此行
            ? config.build.assetsPublicPath
            : config.dev.assetsPublicPath
        },
