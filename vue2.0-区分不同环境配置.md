@@ -43,7 +43,8 @@
 ### 6.build/build.js
 
      找到process.env.NODE_ENV = 'production'注释掉
-     找到const spinner = ora('building for production...')改成const spinner = ora('building for ' + process.env.NODE_ENV )
+     找到const spinner = ora('building for production...')
+     改成const spinner = ora('building for ' + process.env.NODE_ENV )
     
 ### 7.build/utils.js
 
