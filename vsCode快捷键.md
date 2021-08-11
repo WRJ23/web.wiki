@@ -13,4 +13,5 @@ Ctrl+Shift+\
 ### 选择当前选择的所有出现
 Ctrl + Shift + L
 ### 选中多个不连续的变量可一起复制粘贴
-alt+双击  ctrl+C  ctrl+V
+alt+双击  
+ctrl+C  ctrl+V
